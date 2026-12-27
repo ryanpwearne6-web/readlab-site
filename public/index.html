@@ -122,12 +122,15 @@ footer .fine{font-size:14px;color:#dbe6ff;max-width:80ch}
  .card{padding:30px 18px 20px;min-height:352px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+.trust{list-style:none;padding:0;margin:26px 0 0;display:flex;flex-wrap:wrap;gap:10px 28px;font-weight:600;color:var(--deep)}
+.trust li{display:flex;align-items:center;gap:9px}.trust svg{width:22px;height:22px;flex:none}.trust a{color:inherit}
 </style>
+<script src="https://payhip.com/payhip.js" async></script>
 </head>
 <body>
 <header>
   <a class="logo" href="#top"><svg viewBox="0 0 48 40" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M24 9C19 5 12 4 4 5v27c8-1 15 0 20 4 5-4 12-5 20-4V5C36 4 29 5 24 9zm0 0v27M10 13c3 0 6 .5 8 1.500M10 20c3 0 6 .5 8 1.500M38 13c-3 0-6 .5-8 1.500M38 20c-3 0-6 .5-8 1.500"/></svg>Read Lab</a>
-  <nav aria-label="Main"><a href="#guides">Hard moments</a><a href="#school">Starting school</a><a href="#reading">Reading</a><a href="#about">About</a></nav>
+  <nav aria-label="Main"><a href="#guides">Shop</a><a href="#school">Starting school</a><a href="#reading">Reading</a><a href="#about">About</a></nav>
   <a class="btn" href="#free">Free resources</a>
 </header>
 <main id="top">
@@ -135,7 +138,7 @@ footer .fine{font-size:14px;color:#dbe6ff;max-width:80ch}
   <div class="say">
     <h1>What teachers ask instead of “How was your day?”</h1>
     <p class="lead">Print the free question cards, stick them on the fridge, and ask one tonight. Made by an Australian primary school teacher.</p>
-    <div class="acts"><a class="btn" href="https://payhip.com/b/Jkmdu">Get the free cards</a><a class="btn line" href="#guides">See the parent guides</a></div>
+    <div class="acts"><a class="btn payhip-buy-button" data-theme="none" data-method="overlay" data-product="Jkmdu" href="https://payhip.com/b/Jkmdu">Get the free cards</a><a class="btn line" href="#guides">See the parent guides</a></div>
     <p class="note">One printable page with 21 questions. The checkout asks what you want to pay, and $0 is fine.</p>
   </div>
   <div class="fridge">
@@ -150,12 +153,12 @@ footer .fine{font-size:14px;color:#dbe6ff;max-width:80ch}
 
 <section class="band free" id="free">
   <h2>Start with something free</h2>
-  <p class="lead">Pick the one that fits your week. Each opens on Payhip, our download shop.</p>
+  <p class="lead">Pick the one that fits your week. Payhip handles the checkout and sends your download.</p>
   <div class="rows">
-    <div class="row"><div><h3>Question Cards, one page</h3><p>All 21 questions on one page for the fridge.</p></div><a class="btn blue" href="https://payhip.com/b/Jkmdu">Get the page</a></div>
-    <div class="row"><div><h3>Question Cards, full guide</h3><p>10 pages. The same 21 questions, why each one works, and what to say after your child answers.</p></div><a class="btn blue" href="https://payhip.com/b/cGgyI">Get the guide</a></div>
-    <div class="row"><div><h3>Step by Step Reading Guide</h3><p>Simple strategies for helping your child with reading at home.</p></div><a class="btn blue" href="https://payhip.com/b/w1Yl3">Get the guide</a></div>
-    <div class="row"><div><h3>Letter-Sound Set 1</h3><p>Four word lists, how-to videos and activities for the sounds m, n, a, p and t.</p></div><a class="btn blue" href="https://payhip.com/b/z58Lp">Get Set 1</a></div>
+    <div class="row"><div><h3>Question Cards, one page</h3><p>All 21 questions on one page for the fridge.</p></div><a class="btn blue payhip-buy-button" data-theme="none" data-method="overlay" data-product="Jkmdu" href="https://payhip.com/b/Jkmdu">Get the page</a></div>
+    <div class="row"><div><h3>Question Cards, full guide</h3><p>10 pages. The same 21 questions, why each one works, and what to say after your child answers.</p></div><a class="btn blue payhip-buy-button" data-theme="none" data-method="overlay" data-product="cGgyI" href="https://payhip.com/b/cGgyI">Get the guide</a></div>
+    <div class="row"><div><h3>Step by Step Reading Guide</h3><p>Simple strategies for helping your child with reading at home.</p></div><a class="btn blue payhip-buy-button" data-theme="none" data-method="overlay" data-product="w1Yl3" href="https://payhip.com/b/w1Yl3">Get the guide</a></div>
+    <div class="row"><div><h3>Letter-Sound Set 1</h3><p>Four word lists, how-to videos and activities for the sounds m, n, a, p and t.</p></div><a class="btn blue payhip-buy-button" data-theme="none" data-method="overlay" data-product="z58Lp" href="https://payhip.com/b/z58Lp">Get Set 1</a></div>
   </div>
   <div class="quotes"><h3>What people said about the free resources</h3>
     <figure><blockquote>“Just downloaded - can’t believe it’s free! Thanks mate!”</blockquote><figcaption>Chris, Sydney</figcaption></figure>
@@ -167,10 +170,11 @@ footer .fine{font-size:14px;color:#dbe6ff;max-width:80ch}
 <section class="band" id="guides">
   <h2>For the moments when you don’t know what to say</h2>
   <p class="lead">Three printable guides with the words ready to use. Take one, or get all three together.</p>
+  <ul class="trust"><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#1a4db5"/><path d="M7 12.500l3.500 3.500L17 9" fill="none" stroke="#fff" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"/></svg>Pay by card or PayPal</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#1a4db5"/><path d="M7 12.500l3.500 3.500L17 9" fill="none" stroke="#fff" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"/></svg>Secure checkout by Payhip</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#1a4db5"/><path d="M7 12.500l3.500 3.500L17 9" fill="none" stroke="#fff" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"/></svg>Download after you pay</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#1a4db5"/><path d="M7 12.500l3.500 3.500L17 9" fill="none" stroke="#fff" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Questions? <a href="mailto:hello@readlab.com.au">hello@readlab.com.au</a></span></li></ul>
   <div class="pack">
     <div><h3>The Parent Pack</h3><p>All three guides below: a question for every day, better phrases for hard moments, and tools for big feelings.</p>
       <div class="price">A$19 <small>A$27 if bought separately</small></div>
-      <a class="btn" href="https://payhip.com/b/vkFVY">Get the Parent Pack</a></div>
+      <a class="btn payhip-buy-button" data-theme="none" data-method="overlay" data-product="vkFVY" href="https://payhip.com/b/vkFVY">Get the Parent Pack</a></div>
     <div class="art" aria-hidden="true">
       <div class="sheet s1">30-Day Question Calendar<svg viewBox="0 0 100 70" fill="#1a4db5"><g id="d"><rect width="20" height="18" rx="4"/><rect x="26" width="20" height="18" rx="4"/><rect x="52" width="20" height="18" rx="4"/><rect x="78" width="20" height="18" rx="4"/></g><use href="#d" y="25"/><use href="#d" y="50" opacity=".45"/></svg></div>
       <div class="sheet s3">Calm Down Toolkit<svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="46" fill="#fff"/><path d="M50 50V4a46 46 0 0 1 43.700 31.800z" fill="#e5484d"/><path d="M50 50l43.700-14.200A46 46 0 0 1 77 87.200z" fill="#ffb627"/><path d="M50 50l27 37.200a46 46 0 0 1-54 0z" fill="#1c8a5a"/><path d="M50 50L23 87.200A46 46 0 0 1 6.300 35.800z" fill="#1a4db5"/><path d="M50 50L6.300 35.800A46 46 0 0 1 50 4z" fill="#8fc7e6"/></svg></div>
@@ -178,9 +182,9 @@ footer .fine{font-size:14px;color:#dbe6ff;max-width:80ch}
     </div>
   </div>
   <div class="cols">
-    <article><h3>The 30-Day Question Calendar</h3><p>One question a day for mornings, after school, dinner or bedtime, with the phrase to say after. 13 pages.</p><div class="cost">A$9</div><a class="btn line" href="https://payhip.com/b/rtU1p">Get the calendar</a></article>
-    <article><h3>Say This, Not That</h3><p>30 phrase swaps for 10 hard moments, including school refusal, homework battles and morning meltdowns. 12 pages.</p><div class="cost">A$9</div><a class="btn line" href="https://payhip.com/b/tveKw">Get the phrases</a></article>
-    <article><h3>The Calm Down Toolkit</h3><p>A feelings wheel, body map, breathing cards, sentence starters and choice board to print. For ages 4 to 12.</p><div class="cost">A$9</div><a class="btn line" href="https://payhip.com/b/vlKfu">Get the toolkit</a></article>
+    <article><h3>The 30-Day Question Calendar</h3><p>One question a day for mornings, after school, dinner or bedtime, with the phrase to say after. 13 pages.</p><div class="cost">A$9</div><a class="btn line payhip-buy-button" data-theme="none" data-method="overlay" data-product="rtU1p" href="https://payhip.com/b/rtU1p">Get the calendar</a></article>
+    <article><h3>Say This, Not That</h3><p>30 phrase swaps for 10 hard moments, including school refusal, homework battles and morning meltdowns. 12 pages.</p><div class="cost">A$9</div><a class="btn line payhip-buy-button" data-theme="none" data-method="overlay" data-product="tveKw" href="https://payhip.com/b/tveKw">Get the phrases</a></article>
+    <article><h3>The Calm Down Toolkit</h3><p>A feelings wheel, body map, breathing cards, sentence starters and choice board to print. For ages 4 to 12.</p><div class="cost">A$9</div><a class="btn line payhip-buy-button" data-theme="none" data-method="overlay" data-product="vlKfu" href="https://payhip.com/b/vlKfu">Get the toolkit</a></article>
   </div>
 </section>
 
@@ -193,17 +197,17 @@ footer .fine{font-size:14px;color:#dbe6ff;max-width:80ch}
     <li><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="#ffb627"/><g fill="#1a2f7a"><circle cx="21" cy="21" r="7"/><path d="M11 50V37a10 10 0 0 1 20 0v13z"/></g><g fill="#fff"><circle cx="43" cy="29" r="5.500"/><path d="M35 50v-8a8 8 0 0 1 16 0v8z"/></g><path d="M29 41h8" stroke="#1a2f7a" stroke-width="4" stroke-linecap="round"/></svg><h3>Handover</h3><p>Hand them to their teacher.</p></li>
     <li><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="#cdeaf8"/><path d="M17 14h20v37H17z" fill="#1a4db5"/><circle cx="32" cy="33" r="2.500" fill="#ffb627"/><path d="M41 33h13m-6-7l7 7-7 7" stroke="#1a2f7a" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Leave</h3><p>Go once they’re with their teacher.</p></li>
   </ol>
-  <div class="acts"><a class="btn" href="https://www.instagram.com/read.lab_/">Follow for school-start tips</a><a class="btn line" href="https://payhip.com/b/tveKw">Phrases for school refusal, A$9</a></div>
+  <div class="acts"><a class="btn" href="https://www.instagram.com/read.lab_/">Follow for school-start tips</a><a class="btn line payhip-buy-button" data-theme="none" data-method="overlay" data-product="tveKw" href="https://payhip.com/b/tveKw">Phrases for school refusal, A$9</a></div>
 </section>
 
 <section class="band read" id="reading">
   <h2>Help your child learn to read</h2>
   <p class="lead">Plain-language guides for parents. You don’t need any teaching experience.</p>
   <div class="rows">
-    <div class="row"><div><h3>How to Teach Your Child to Read at Home</h3><p>Five core reading skills, a five-minute daily routine, and what to do when your child struggles or avoids reading.</p></div><a class="btn" href="https://payhip.com/b/jenUl">Get it, A$39</a></div>
-    <div class="row"><div><h3>Phonics for Parents</h3><p>How letter-sounds work, what to teach, and what can wait. Useful when your child knows their sounds but still finds reading hard.</p></div><a class="btn" href="https://payhip.com/b/02Aw6">Get it, A$19</a></div>
+    <div class="row"><div><h3>How to Teach Your Child to Read at Home</h3><p>Five core reading skills, a five-minute daily routine, and what to do when your child struggles or avoids reading.</p></div><a class="btn payhip-buy-button" data-theme="none" data-method="overlay" data-product="jenUl" href="https://payhip.com/b/jenUl">Get it, A$39</a></div>
+    <div class="row"><div><h3>Phonics for Parents</h3><p>How letter-sounds work, what to teach, and what can wait. Useful when your child knows their sounds but still finds reading hard.</p></div><a class="btn payhip-buy-button" data-theme="none" data-method="overlay" data-product="02Aw6" href="https://payhip.com/b/02Aw6">Get it, A$19</a></div>
     <div class="row"><div><h3>Letter-Sound Sets 2 to 5</h3><p>The next steps after the free Set 1, in order. Each full set has word lists, books and games, and costs A$19. Sets 4 and 5 also include readers.</p></div>
-      <div class="sets"><a class="btn line" href="https://payhip.com/b/fmPgG">Set 2</a><a class="btn line" href="https://payhip.com/b/chvXG">Set 3</a><a class="btn line" href="https://payhip.com/b/sawyP">Set 4</a><a class="btn line" href="https://payhip.com/b/hgLW0">Set 5</a></div></div>
+      <div class="sets"><a class="btn line payhip-buy-button" data-theme="none" data-method="overlay" data-product="fmPgG" href="https://payhip.com/b/fmPgG">Set 2</a><a class="btn line payhip-buy-button" data-theme="none" data-method="overlay" data-product="chvXG" href="https://payhip.com/b/chvXG">Set 3</a><a class="btn line payhip-buy-button" data-theme="none" data-method="overlay" data-product="sawyP" href="https://payhip.com/b/sawyP">Set 4</a><a class="btn line payhip-buy-button" data-theme="none" data-method="overlay" data-product="hgLW0" href="https://payhip.com/b/hgLW0">Set 5</a></div></div>
   </div>
 </section>
 
@@ -215,17 +219,17 @@ footer .fine{font-size:14px;color:#dbe6ff;max-width:80ch}
     <p style="margin-top:14px">Teachers learn which questions get children talking. Most parents never get shown them, so I put mine on a page you can stick on the fridge.</p>
   </div>
   <div>
-    <details open><summary>How do I get my download?</summary><p>Every button opens Payhip, which handles checkout and delivers your files. The guides are PDFs. Most Letter-Sound Sets come as ZIP folders, which are easiest to open on a computer.</p></details>
+    <details open><summary>How do I get my download?</summary><p>Payhip handles the checkout and sends your files as soon as you finish. The guides are PDFs. Most Letter-Sound Sets come as ZIP folders, which are easiest to open on a computer.</p></details>
     <details><summary>Is the free one really free?</summary><p>Yes. Payhip shows a “pay what you want” box. Enter 0 and carry on.</p></details>
     <details><summary>Where should I start?</summary><p>With the one-page Question Cards. Choose one moment and ask one question. If you like it, the calendar gives you one for each day.</p></details>
-    <details><summary>I have a question. How do I reach you?</summary><p>Send a message to <a href="https://www.instagram.com/read.lab_/">read.lab_ on Instagram</a>.</p></details>
+    <details><summary>I have a question. How do I reach you?</summary><p>Email <a href="mailto:hello@readlab.com.au">hello@readlab.com.au</a> or send a message to <a href="https://www.instagram.com/read.lab_/">read.lab_ on Instagram</a>.</p></details>
   </div>
 </section>
 </main>
 <footer class="band">
   <h2>Ask one question tonight</h2>
-  <div><a class="btn" href="https://payhip.com/b/Jkmdu">Get the free cards</a></div>
-  <div class="links"><a href="https://www.tiktok.com/@read.lab">TikTok</a><a href="https://www.instagram.com/read.lab_/">Instagram</a><a href="https://payhip.com/ReadLab">Shop on Payhip</a></div>
+  <div><a class="btn payhip-buy-button" data-theme="none" data-method="overlay" data-product="Jkmdu" href="https://payhip.com/b/Jkmdu">Get the free cards</a></div>
+  <div class="links"><a href="https://www.tiktok.com/@read.lab">TikTok</a><a href="https://www.instagram.com/read.lab_/">Instagram</a><a href="mailto:hello@readlab.com.au">hello@readlab.com.au</a></div>
   <p class="fine">Read Lab shares general education information for parents. It doesn’t replace advice from your child’s teacher, doctor or psychologist.</p>
 </footer>
 <script>
